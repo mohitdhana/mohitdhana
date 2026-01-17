@@ -1,16 +1,50 @@
-## Hi there 👋
+# 🧑‍💻 Mohit Kumar  
+### Software Engineer | Builder | SaaS & AI Enthusiast  
 
-<!--
-**mohitdhana/mohitdhana** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I have **4+ years of experience** building performant, user-focused web applications.  
+I care deeply about **clean architecture, performance, and UX**, and I enjoy shipping real products instead of chasing hype.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 What I'm Working On
+- Building a **Virtual Company Platform**
+- Developing and scaling **SaaS products**
+- Exploring **AI-powered tools**
+- Contributing to **open-source**
+- Freelance & startup-focused development
+
+---
+
+## 🧠 Tech Stack
+
+### Frontend
+- JavaScript  
+- Next.js  
+- Tailwind CSS  
+
+### Backend & Other Skills
+- Node.js  
+- Express.js  
+- Python  
+- C  
+- Java  
+
+---
+
+## 🎯 Focus Areas
+- SaaS  
+- AI Tools  
+- Open Source  
+- Freelance  
+- Startups  
+
+---
+
+## 🧩 Core Values
+- Performance  
+- UX  
+- Clean Code  
+
+---
+
+> **“I care about shipping, not hype.”**
